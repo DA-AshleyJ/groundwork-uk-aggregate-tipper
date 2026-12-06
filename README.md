@@ -1,6 +1,6 @@
 # UK Aggregate Tipper
 
-Tri-axle tipper with staged ram extension and tailgate movement. On Steam 0.1.4.10, use the current launcher to import the [encrypted tipper](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/download/launcher-preview-5/uk-aggregate-tipper.gwsmod) and [encrypted Groundwork PTO](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/download/launcher-preview-5/groundwork-pto.gwsmod) after installing the release key from the author.
+Tri-axle tipper with staged ram extension and tailgate movement. On Steam 0.1.4.10, use [Launcher Preview 6 or newer](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/latest) to import the [encrypted tipper](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/download/launcher-preview-6/uk-aggregate-tipper.gwsmod) and [encrypted Groundwork PTO](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/download/launcher-preview-6/groundwork-pto.gwsmod) directly. The launcher includes the release key.
 
 [Earlier plain package for 0.1.4.8](https://raw.githubusercontent.com/DA-AshleyJ/groundwork-mod-launcher/main/downloads/uk-aggregate-tipper.gwsmod) · [Earlier package scan](https://www.virustotal.com/gui/file/d8402ef79d59b4adc206c2343ec7d9a247c929c1bd390b19d3a11428ac6cee32) · [Launcher installation guide](https://github.com/DA-AshleyJ/groundwork-mod-launcher/blob/main/docs/INSTALLING-MODS.md#use-the-tipper-and-its-pto-together)
 
