@@ -32,6 +32,12 @@ If the bed will not move, check that the tractor offers **Unhitch trailer** and 
 
 [All mod guides](https://github.com/DA-AshleyJ/groundwork-mod-launcher/blob/main/docs/mods/README.md) · [Launcher setup](https://github.com/DA-AshleyJ/groundwork-mod-launcher/blob/main/docs/INSTALLING-MODS.md) · [Project home](https://github.com/DA-AshleyJ/groundwork-mod-launcher)
 
+## Preview 38 download
+
+[Download UK Aggregate Tipper 0.16.0](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/download/launcher-preview-38/uk-aggregate-tipper.gwsmod) · [Fleet setup](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/download/launcher-preview-38/Groundwork-Mod-Launcher-Fleet-Setup.exe) · [Release notes and outstanding checks](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/tag/launcher-preview-38)
+
+Package SHA-256 `ca2e4ce3516eda8592df9ae9957d0cca11fe60d22d2fcd4e09c61d33b0fd4b71`
+
 ## Credits
 
 - Groundwork integration by Ashley and the Groundwork Mod Launcher contributors. [Launcher credits](https://github.com/DA-AshleyJ/groundwork-mod-launcher/blob/main/CREDITS.md)
