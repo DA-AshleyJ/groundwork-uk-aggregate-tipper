@@ -1,12 +1,36 @@
 # UK Aggregate Tipper
 
-Tri-axle tipper with staged ram extension and tailgate movement. On Steam 0.1.4.10, use [Launcher Preview 6 or newer](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/latest) to import the [encrypted tipper](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/download/launcher-preview-6/uk-aggregate-tipper.gwsmod) and [encrypted Groundwork PTO](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/download/launcher-preview-6/groundwork-pto.gwsmod) directly. The launcher includes the release key.
+This three-axle semi-trailer carries up to **15.5 m³** of loose soil. An excavator loads the open bed from above. At the delivery point, a telescopic ram lifts the front of the bed and the tailgate opens as the load comes out.
 
-[Earlier plain package for 0.1.4.8](https://raw.githubusercontent.com/DA-AshleyJ/groundwork-mod-launcher/main/downloads/uk-aggregate-tipper.gwsmod) · [Earlier package scan](https://www.virustotal.com/gui/file/d8402ef79d59b4adc206c2343ec7d9a247c929c1bd390b19d3a11428ac6cee32) · [Launcher installation guide](https://github.com/DA-AshleyJ/groundwork-mod-launcher/blob/main/docs/INSTALLING-MODS.md#use-the-tipper-and-its-pto-together)
+![An excavator bucket over the UK tipper, with soil settled inside the bed behind the Scania](uk-aggregate-tipper-loading.png)
 
-[Legacy standalone ZIP](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/download/mods-preview-1/UK-Aggregate-Tipper-v2.zip) · [Standalone DLL review status](https://github.com/DA-AshleyJ/groundwork-pto#scan-results)
+> Preview 38 changes how the bed keeps its soil during turns. The save warning below still applies.
 
-![UK Aggregate Tipper in Groundwork Simulator](uk-aggregate-tipper.jpg)
+## Install on Windows
+
+Use the [latest launcher](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/latest) with Steam Groundwork Simulator 0.1.4.10. Select **UK Aggregate Tipper** in **GitHub mods** or [download the package](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/latest/download/uk-aggregate-tipper.gwsmod) and choose **Install from file**. Install the launcher update as well to pick up changes to the vehicle controls and sound. For manual installation, also [install Groundwork PTO](https://github.com/DA-AshleyJ/groundwork-mod-launcher/releases/latest/download/groundwork-pto.gwsmod).
+
+## Get ready to load
+
+Install **UK Aggregate Tipper** and [Groundwork PTO](https://github.com/DA-AshleyJ/groundwork-mod-launcher/blob/main/docs/mods/groundwork-pto.md) together. Select the trailer in **Play → Session mods**. Include the [Scania G500 XT](https://github.com/DA-AshleyJ/groundwork-mod-launcher/blob/main/docs/mods/scania-xt-6x4.md) if you plan to tow with it. You can also use a TT-66.
+
+1. Order the trailer from **Field Journal → Machine Dealer → Machines & Equipment**. Reverse the tractor under the front of the trailer until the hitch action appears.
+2. Couple up, park on level ground and lower the bed fully. Leave room alongside it for the excavator to swing.
+3. Aim the bucket teeth inside the sidewalls before opening the bucket. Start with one scoop and check that the soil settles in the bed. Move along the trailer as you load to spread the pile.
+
+## Tip the load
+
+1. Line up the rear of the trailer with the drop point and apply the parking brake. Stay in the towing vehicle and select **Equipment → Engage PTO**.
+2. Hold the **right stick up** to raise the bed. Release it to hold the angle, then push **down** to lower. On a keyboard, follow **Raise bed** and **Lower bed** on the PTO panel.
+3. Lower the bed fully and select **Stop PTO** before driving. The game can still show **Ramps down · up** in its standard trailer hints. Use the PTO panel for the tipper.
+
+![A TT-66 with the UK trailer tipped, showing the extended ram and open space under the bed](uk-aggregate-tipper.jpg)
+
+**Before saving**, finish the delivery and empty the trailer. Soil has disappeared from loaded trailers after reopening a save.
+
+If the bed will not move, check that the tractor offers **Unhitch trailer** and that the panel identifies the UK tipper. The [PTO guide](https://github.com/DA-AshleyJ/groundwork-mod-launcher/blob/main/docs/mods/groundwork-pto.md) explains how to check the active controls.
+
+[All mod guides](https://github.com/DA-AshleyJ/groundwork-mod-launcher/blob/main/docs/mods/README.md) · [Launcher setup](https://github.com/DA-AshleyJ/groundwork-mod-launcher/blob/main/docs/INSTALLING-MODS.md) · [Project home](https://github.com/DA-AshleyJ/groundwork-mod-launcher)
 
 ## Credits
 
